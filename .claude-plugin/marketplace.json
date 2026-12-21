@@ -4,5 +4,12 @@
     "name": "MacPaw",
     "url": "https://github.com/MacPaw"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "catalog-mcp",
+      "source": "./plugins/catalog-mcp",
+      "description": "Guides a MacPaw developer through putting a single app on sale with the MacPaw MCP server: pick the organization and application, choose the plans (1 to 5 Macs), set the prices, and check that they are active in the marketplace. Grants are created for you. Ships the MCP server connection.",
+      "homepage": "https://github.com/MacPaw/developer-ai-plugins/tree/main/plugins/catalog-mcp"
+    }
+  ]
 }
