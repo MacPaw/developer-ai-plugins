@@ -58,6 +58,25 @@ If you already added the server yourself with `claude mcp add ... macpaw`, the p
 adds a second connection to the same URL. Remove the manual one with
 `claude mcp remove macpaw` to keep only one.
 
+## Troubleshooting
+
+**The `macpaw` server of the plugin is not listed in `/mcp`, or sign-in fails.** Restart the
+session first. If it still fails, add the server by hand:
+
+```bash
+claude mcp add --transport http --client-id mcp-developer --callback-port 8787 macpaw https://api.macpaw.com/mcp
+```
+
+Then run `/mcp`, select `macpaw` and sign in with MacPaw ID. The skill finds its tools by
+the last part of their names, so it works with this server too.
+
+- Use one `macpaw` server only. If the plugin's server works later, remove the manual one with
+  `claude mcp remove macpaw`. If you keep the manual one, disable the plugin's copy in `/mcp`.
+- The sign-in uses port 8787 on your machine. If another program uses it, close that program
+  and try again.
+- If the skill says it cannot reach the MacPaw server, the tools are missing: the server is not
+  signed in. Sign in with `/mcp` and run the skill again.
+
 ## Limits and safety
 
 - Every write needs one yes from the developer first. The summary names each grant that

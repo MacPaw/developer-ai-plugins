@@ -26,7 +26,7 @@ Then restart Claude Code. The same in a terminal, in one line:
 claude plugin marketplace add MacPaw/developer-ai-plugins && claude plugin install catalog-mcp@macpaw-developer
 ```
 
-**2. Sign in** (once). Run `/mcp`, select the `macpaw` server that belongs to `catalog-mcp`, and sign in with MacPaw ID.
+**2. Sign in** (once). Run `/mcp`, select the `macpaw` server that belongs to `catalog-mcp`, and sign in with MacPaw ID. If the server is not listed, or sign-in fails, see [Troubleshooting](plugins/catalog-mcp/README.md#troubleshooting).
 
 **3. Run it.** Run `/catalog-mcp:offer-setup`. You pick from lists, and you see a summary before anything is created. To only look at your app, without changing anything, run `/catalog-mcp:offer-setup status`.
 
