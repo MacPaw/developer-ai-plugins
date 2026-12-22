@@ -15,7 +15,7 @@ Restart the session after installing a plugin that ships an MCP server, then run
 
 | Plugin | What it does |
 |---|---|
-| _none yet_ | |
+| [`catalog-mcp`](plugins/catalog-mcp) | Put a single app on sale: choose the plans (1 to 5 Macs), set the prices and check that they are active in the marketplace. Run `/offer-setup`. |
 
 ## Layout
 

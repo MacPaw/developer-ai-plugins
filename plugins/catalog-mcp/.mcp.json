@@ -1,0 +1,10 @@
+{
+  "macpaw": {
+    "type": "http",
+    "url": "https://api.macpaw.com/mcp",
+    "oauth": {
+      "clientId": "mcp-developer",
+      "callbackPort": 8787
+    }
+  }
+}
