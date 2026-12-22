@@ -7,7 +7,7 @@ The grants the plans need are created for the developer.
 
 ## What it does
 
-- **Skill `offer-setup`** (run it with `/offer-setup`):
+- **Skill `offer-setup`** (run it with `/catalog-mcp:offer-setup`):
   1. lists the developer's organizations (`account_list_my_organizations`) and picks the
      only one automatically, or asks;
   2. lists the active applications of the organization
@@ -48,7 +48,11 @@ those, contact MacPaw developer support.
 ```
 
 Restart the session, run `/mcp`, select the `macpaw` server and sign in with MacPaw ID.
-Then run `/offer-setup`.
+Then run `/catalog-mcp:offer-setup`, or `/catalog-mcp:offer-setup status` to only look (nothing is written).
+
+You need a MacPaw ID account that is a member of your organization, an active app with a short
+description and an icon, and, for paid prices, a finished Stripe onboarding. The plans and prices you
+confirm go on sale at once and cannot be changed or deleted with this plugin.
 
 If you already added the server yourself with `claude mcp add ... macpaw`, the plugin
 adds a second connection to the same URL. Remove the manual one with
