@@ -4,6 +4,12 @@ All notable changes to the `catalog-mcp` plugin are recorded here.
 
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); the plugin uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.2] - 2026-12-23
+
+### Added
+
+- README section on how to update the plugin, for users and maintainers.
+
 ## [0.1.1] - 2026-12-23
 
 ### Changed
