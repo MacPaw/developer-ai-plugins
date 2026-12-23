@@ -209,11 +209,10 @@ Then call `inventory_get_application` with the chosen id and check two things:
   example the iPhone version of a Mac app). Stop, say so, and ask the developer to choose
   the main app instead: its id is that `primaryApplicationId`. The grant of the main app
   covers its companions too.
-- The product card takes its title, description and icon from the app. If
-  `shortDescription` is empty, or `iconUrl` is null and `icons` is empty, stop before you
-  create anything. Say which of the two is missing and: "The app needs a short description
-  and an icon before it can be put on sale. Add them in the Developer Portal, then run
-  `/offer-setup` again."
+- The product card takes its title and description from the app. If `shortDescription` is
+  empty, stop before you create anything. Say: "The app needs a short description before
+  it can be put on sale. Add it in the Developer Portal, then run `/offer-setup` again."
+  Do not check the icon: the product card gets a default icon when the app has none.
 
 ## Step 3 of 5: Choose the plans
 
@@ -440,7 +439,7 @@ After the "Yes", do this in order. Stop on the first error.
 | `401` | "Your sign-in has expired. Run `/mcp`, sign in again, then run `/offer-setup` again." The plans were not created, the licenses stay. Stop. |
 | `403` | "Your account is not allowed to manage the plans and prices of this organization. Ask the organization owner to give you access." The licenses stay. Stop. Do not try another way. |
 | `409` | The app already has a product, or a creation is already running. Say so, do not send it again, and take `productId` from the error body (`params.productId`). Say: "This app already has a product, so I will check it." **Go to step 5.** |
-| `422`, the app has no short description or no icon | "The app needs a short description and an icon. Add them in the Developer Portal, then run `/offer-setup` again. The licenses stay and I will use them." Stop. |
+| `422`, the app has no short description | "The app needs a short description. Add it in the Developer Portal, then run `/offer-setup` again. The licenses stay and I will use them." Stop. |
 | `422`, the Stripe account is missing (`stripeAccount.missing`) or the onboarding is not finished (`stripeAccount.onboardingNotCompleted`) | "A paid price needs the Stripe account of your organization. It is created when you finish the Stripe onboarding in your Developer Portal account, and that is not done yet. Finish it, then run `/offer-setup` again. The licenses stay and I will use them. A free plan does not need Stripe." Stop. |
 | `422`, the grant does not belong to the app, or the app is not found | "The service says a license or the app does not match. Contact MacPaw developer support." Stop. |
 | `5xx` or a timeout | "The service had a problem." Ask the developer before you try once more. It is safe: if the first call worked, the service answers that a creation is running and gives its `productId`. |

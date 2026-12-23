@@ -13,7 +13,7 @@ The grants the plans need are created for the developer.
   2. lists the active applications of the organization
      (`inventory_list_organization_applications`) and picks the only one automatically,
      or asks; a companion application is refused in favour of its main application, and an
-     application with no short description or no icon is refused before anything is created;
+     application with no short description is refused before anything is created;
   3. reads the grants of the application (`entitlement_search_grants`; a grant named
      `Developer test grant` is test data and is ignored) and asks for the license type
      (`per_device` or `per_user`) and the numbers of Macs, 1 to 5, several allowed. One
@@ -51,7 +51,7 @@ Restart the session, run `/mcp`, select the `macpaw` server and sign in with Mac
 Then run `/catalog-mcp:offer-setup`, or `/catalog-mcp:offer-setup status` to only look (nothing is written).
 
 You need a MacPaw ID account that is a member of your organization, an active app with a short
-description and an icon, and, for paid prices, a finished Stripe onboarding. The plans and prices you
+description, and, for paid prices, a finished Stripe onboarding. The plans and prices you
 confirm go on sale at once and cannot be changed or deleted with this plugin.
 
 If you already added the server yourself with `claude mcp add ... macpaw`, the plugin

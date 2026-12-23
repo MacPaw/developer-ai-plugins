@@ -1,6 +1,6 @@
 {
   "name": "catalog-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Guides a MacPaw developer through putting a single app on sale with the MacPaw MCP server: pick the organization and application, choose the plans (1 to 5 Macs), set the prices, and check that they are active in the marketplace. Grants are created for you. Ships the MCP server connection.",
   "homepage": "https://github.com/MacPaw/developer-ai-plugins/tree/main/plugins/catalog-mcp",
   "author": {
