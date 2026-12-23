@@ -58,6 +58,27 @@ If you already added the server yourself with `claude mcp add ... macpaw`, the p
 adds a second connection to the same URL. Remove the manual one with
 `claude mcp remove macpaw` to keep only one.
 
+## Updating
+
+A new version reaches you only after it is merged to `main`, which bumps `version` in the
+plugin manifest. To pick it up:
+
+```bash
+/plugin marketplace update macpaw-developer
+/plugin update catalog-mcp@macpaw-developer
+```
+
+Then restart the session (or run `/reload-plugins`) so the new `offer-setup` skill loads.
+If `/plugin` shows no update, the new version is not merged yet. Check `CHANGELOG.md` for
+the latest released version.
+
+### For maintainers: releasing a change
+
+- Edit the plugin, then bump `version` in `.claude-plugin/plugin.json` and add an entry at
+  the top of `CHANGELOG.md`. Without a version bump, users do not get the change.
+- Run `claude plugin validate` on the plugin and on the marketplace.
+- Merge the pull request. Users can then update as above.
+
 ## Troubleshooting
 
 **The `macpaw` server of the plugin is not listed in `/mcp`, or sign-in fails.** Restart the
